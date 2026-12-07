@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GreenLeaf Digital Solutions | Grow Your Business</title>
+
+    <meta name="description" content="GreenLeaf Digital Solutions helps businesses grow online through SEO, website design and digital marketing.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">GreenLeaf.</h2>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO GREENLEAF</p>
+
+            <h1>Grow Your Business With Digital Solutions</h1>
+
+            <p>
+                We help businesses build a strong online presence
+                through creative website design, SEO and digital marketing.
+            </p>
+
+            <a href="#services" class="btn">Explore Our Services</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <h2>About Our Business</h2>
+
+        <p>
+            GreenLeaf Digital Solutions is a sample digital marketing
+            agency website created to help businesses improve their
+            online visibility and connect with customers.
+        </p>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <h2>Our Services</h2>
+
+        <p class="section-intro">
+            Digital solutions to support your business growth.
+        </p>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <h3>SEO</h3>
+                <p>Improve your website visibility in search engines.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Website Design</h3>
+                <p>Create professional and responsive business websites.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Social Media Marketing</h3>
+                <p>Build your brand presence on social media platforms.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us section">
+        <h2>Why Choose GreenLeaf?</h2>
+
+        <p>Creative ideas, professional design and customer-focused solutions.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Have a project in mind? Send us an enquiry.</p>
+
+        <form name="contact" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="contact">
+
+            <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dhanalakshmi Jewellers | Gold &amp; Silver Merchants, Market Road, Mancherial</title>
+<meta name="description" content="Dhanalakshmi Jewellers, gold and silver merchants on Market Road, Mancherial. Hallmark jewellery for weddings, festivals and everyday wear. Visit us or message on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600&family=Noto+Sans+Telugu:wght@400;600&display=swap" rel="stylesheet">
+
+<!-- Helps Google show the shop as a local business. Add the phone number here too. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "JewelryStore",
+  "name": "Dhanalakshmi Jewellers",
+  "description": "Gold and silver merchants offering BIS 916 hallmarked jewellery.",
+  "telephone": "+918500352211",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Market Road",
+    "addressLocality": "Mancherial",
+    "addressRegion": "Telangana",
+    "addressCountry": "IN"
+  }
+}
+</script>
+
+<style>
+  :root{
+    --maroon:#5b0f1c; --maroon-dark:#3d0912; --gold:#c9a24b; --gold-light:#e8d29a;
+    --ivory:#fbf6ea; --ink:#2a1a1d; --muted:#6f5d5f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',sans-serif;color:var(--ink);background:var(--ivory);line-height:1.6}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:700;line-height:1.15}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+  section{padding:70px 0}
+  .eyebrow{letter-spacing:.25em;font-size:.75rem;text-transform:uppercase;color:var(--gold);font-weight:500}
+  .section-title{font-size:2.4rem;color:var(--maroon);margin:6px 0 10px}
+  .section-sub{color:var(--muted);max-width:560px}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:20;background:var(--maroon-dark);color:var(--ivory);border-bottom:2px solid var(--gold)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .mono{width:40px;height:40px;border:2px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.1rem}
+  .brand-name{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;letter-spacing:.04em}
+  nav ul{display:flex;gap:26px;list-style:none;font-size:.9rem}
+  nav a:hover{color:var(--gold-light)}
+  @media(max-width:720px){nav ul{display:none}.brand-name{font-size:1.1rem}}
+
+  /* Hero */
+  .hero{background:radial-gradient(circle at 70% 30%,#7a1a2b 0%,var(--maroon-dark) 70%);color:var(--ivory);text-align:center;padding:100px 0 90px}
+  .hero h1{font-size:clamp(2.6rem,7vw,4.6rem);color:var(--gold-light);margin:14px 0}
+  .telugu-name{font-family:'Noto Sans Telugu',sans-serif;font-size:1.5rem;color:var(--gold);margin-bottom:14px}
+  .hero p{max-width:560px;margin:0 auto 30px;color:#e9dccd;font-weight:300}
+  .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 28px;border-radius:2px;font-weight:500;font-size:.95rem;border:1.5px solid var(--gold);cursor:pointer;transition:.2s}
+  .btn-gold{background:var(--gold);color:var(--maroon-dark)}
+  .btn-gold:hover{background:var(--gold-light)}
+  .btn-line{color:var(--gold-light)}
+  .btn-line:hover{background:rgba(201,162,75,.15)}
+
+  /* Trust strip */
+  .trust{background:var(--gold);color:var(--maroon-dark)}
+  .trust .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;padding:18px 20px;text-align:center;font-weight:500;font-size:.9rem}
+
+  /* Rates */
+  .rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:28px}
+  .rate{background:#fff;border:1px solid var(--gold-light);padding:22px;text-align:center}
+  .rate small{color:var(--muted);display:block}
+  .rate strong{font-family:'Cormorant Garamond',serif;font-size:1.9rem;color:var(--maroon)}
+  .note{font-size:.8rem;color:var(--muted);margin-top:12px}
+
+  /* Collections */
+  .tabs{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0}
+  .tab{padding:8px 20px;border:1px solid var(--gold);background:transparent;color:var(--maroon);cursor:pointer;font-family:inherit;font-size:.85rem}
+  .tab.active,.tab:hover{background:var(--maroon);color:var(--gold-light);border-color:var(--maroon)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+  .card{background:#fff;border:1px solid #eadfc7;overflow:hidden}
+  .card .pic{aspect-ratio:1/1;background:linear-gradient(135deg,var(--maroon) 0%,#8a2638 50%,var(--gold) 140%);display:grid;place-items:center;color:var(--gold-light);font-size:2.6rem}
+  .card .pic img{width:100%;height:100%;object-fit:cover;display:block}
+  .card .info{padding:14px 16px}
+  .card h3{font-size:1.2rem;color:var(--maroon)}
+  .card span{font-size:.8rem;color:var(--muted)}
+  .card a{display:inline-block;margin-top:8px;font-size:.85rem;color:var(--maroon);font-weight:500;border-bottom:1px solid var(--gold)}
+
+  /* About + visit */
+  .alt{background:#f3ead6}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  @media(max-width:800px){.two{grid-template-columns:1fr}}
+  .list{list-style:none;margin-top:14px}
+  .list li{padding:6px 0 6px 26px;position:relative}
+  .list li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
+  iframe{width:100%;height:340px;border:0;border-radius:2px}
+  .contact-line{margin:6px 0}
+
+  footer{background:var(--maroon-dark);color:#d8c9b6;text-align:center;padding:28px 20px;font-size:.85rem}
+  .float-wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;padding:13px 20px;border-radius:40px;font-weight:600;font-size:.9rem;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:30}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand">
+      <div class="mono">DJ</div>
+      <div class="brand-name">Dhanalakshmi Jewellers</div>
+    </a>
+    <nav>
+      <ul>
+        <li><a href="#rates">Today's Rates</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#visit">Visit Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Gold &amp; Silver Merchants</div>
+      <h1>Dhanalakshmi Jewellers</h1>
+      <div class="telugu-name" lang="te">ధనలక్ష్మి జువెల్లర్స్</div>
+      <p>BIS 916 hallmarked showroom for weddings, festivals and everyday moments. Gold jewellery made to order. Find us on Market Road, Mancherial.</p>
+      <div class="btns">
+        <a class="btn btn-gold" id="heroWhatsapp" href="#">Chat on WhatsApp</a>
+        <a class="btn btn-line" href="#collections">View Collections</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap">
+      <div>✦ BIS 916 Hallmarked Jewellery</div>
+      <div>✦ Gold Jewellery Made to Order</div>
+      <div>✦ Market Road, Mancherial</div>
+    </div>
+  </div>
+
+  <section id="rates">
+    <div class="wrap">
+      <div class="eyebrow">Today's Rates</div>
+      <h2 class="section-title">Gold &amp; Silver Rates</h2>
+      <p class="section-sub" id="rateDate"></p>
+      <div class="rates" id="rateCards"></div>
+      <p class="note">Rates change through the day. Please call or message the shop to confirm before buying.</p>
+    </div>
+  </section>
+
+  <section id="collections" class="alt">
+    <div class="wrap">
+      <div class="eyebrow">Collections</div>
+      <h2 class="section-title">Our Jewellery</h2>
+      <p class="section-sub">Browse by category. Tap "Ask on WhatsApp" on any piece to enquire about it.</p>
+      <div class="tabs" id="tabs"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap two">
+      <div>
+        <div class="eyebrow">About Us</div>
+        <h2 class="section-title">Trusted Gold &amp; Silver Merchants</h2>
+        <p>Dhanalakshmi Jewellers is a gold and silver jewellery shop on Market Road, Mancherial, serving families for their weddings, festivals and special occasions.</p>
+        <ul class="list">
+          <li>BIS 916 hallmarked gold jewellery</li>
+          <li>Gold ornaments made to order (బంగారు ఆభరణములు ఆర్డరుపై తయారు చేయబడును)</li>
+          <li>Silver jewellery and articles</li>
+          <li>Pieces for weddings, festivals and daily wear</li>
+          <li>Friendly, in-person help at the shop</li>
+        </ul>
+        <!-- Tip: add the real story here once you talk to the owner (how long the shop has run, family business, etc.) -->
+      </div>
+      <div class="card"><div class="pic" style="aspect-ratio:4/3">💍</div></div>
+    </div>
+  </section>
+
+  <section id="visit" class="alt">
+    <div class="wrap two">
+      <div>
+        <div class="eyebrow">Visit Us</div>
+        <h2 class="section-title">Come see us in person</h2>
+        <p class="contact-line"><strong>Address:</strong> Dhanalakshmi Jewellers, Market Road, Mancherial</p>
+        <p class="contact-line"><strong>Phone:</strong> <a id="phoneLink" href="#"></a></p>
+        <p class="contact-line"><strong>Timings:</strong> <span id="timings"></span></p>
+        <div class="btns" style="justify-content:flex-start;margin-top:20px">
+          <a class="btn btn-gold" id="callBtn" href="#" style="background:var(--maroon);border-color:var(--maroon);color:var(--gold-light)">Call Now</a>
+          <a class="btn btn-gold" id="waBtn" href="#">WhatsApp</a>
+        </div>
+      </div>
+      <iframe id="map" loading="lazy" title="Map showing Dhanalakshmi Jewellers" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> Dhanalakshmi Jewellers, Market Road, Mancherial. All rights reserved.
+</footer>
+
+<a class="float-wa" id="floatWa" href="#">WhatsApp</a>
+
+<script>
+/* =====================================================
+   EDIT THIS BLOCK. Everything on the site updates from here.
+   ===================================================== */
+const CONFIG = {
+  phone: "918500352211",          // country code + number, digits only
+  phoneDisplay: "+91 85003 52211", // how it appears on the page
+  timings: "Mon–Sun, 10:00 AM – 8:30 PM (confirm with the shop)",
+  mapQuery: "Dhanalakshmi Jewellers Market Road Mancherial",
+
+  // Leave a rate as "" to show "Call for rate"
+  rates: {
+    gold22: "",     // 22K gold per gram, e.g. "₹7,200"
+    gold24: "",     // 24K gold per gram
+    silver: ""      // silver per gram
+  },
+
+  // Add your real products here. Put photos in an "images" folder and set image: "images/ring1.jpg"
+  products: [
+    { name: "Gold Necklace",    category: "Gold",   image: "", icon: "📿" },
+    { name: "Gold Bangles",     category: "Gold",   image: "", icon: "⭕" },
+    { name: "Gold Rings",       category: "Gold",   image: "", icon: "💍" },
+    { name: "Bridal Set",       category: "Bridal", image: "", icon: "👑" },
+    { name: "Temple Jewellery", category: "Bridal", image: "", icon: "✨" },
+    { name: "Silver Anklets",   category: "Silver", image: "", icon: "🔗" },
+    { name: "Silver Articles",  category: "Silver", image: "", icon: "🏺" },
+    { name: "Daily Wear Chains",category: "Daily",  image: "", icon: "⛓️" }
+  ]
+};
+/* ===================================================== */
+
+const $ = id => document.getElementById(id);
+const waLink = (msg) => `https://wa.me/${CONFIG.phone}?text=${encodeURIComponent(msg)}`;
+
+// Contact links
+const generalMsg = "Hello Dhanalakshmi Jewellers, I found your website and would like to know more.";
+["heroWhatsapp","waBtn","floatWa"].forEach(id => { $(id).href = waLink(generalMsg); $(id).target = "_blank"; $(id).rel = "noopener"; });
+$("phoneLink").textContent = CONFIG.phoneDisplay;
+$("phoneLink").href = "tel:+" + CONFIG.phone;
+$("callBtn").href = "tel:+" + CONFIG.phone;
+$("timings").textContent = CONFIG.timings;
+$("map").src = "https://www.google.com/maps?q=" + encodeURIComponent(CONFIG.mapQuery) + "&output=embed";
+$("year").textContent = new Date().getFullYear();
+
+// Rates
+const today = new Date().toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
+$("rateDate").textContent = "Rates for " + today;
+const rateItems = [
+  ["22K Gold", "per gram", CONFIG.rates.gold22],
+  ["24K Gold", "per gram", CONFIG.rates.gold24],
+  ["Silver",   "per gram", CONFIG.rates.silver]
+];
+$("rateCards").innerHTML = rateItems.map(([n, u, v]) =>
+  `<div class="rate"><small>${n} · ${u}</small><strong>${v || "Call for rate"}</strong></div>`
+).join("");
+
+// Collections with filter tabs
+const categories = ["All", ...new Set(CONFIG.products.map(p => p.category))];
+let current = "All";
+
+function renderTabs() {
+  $("tabs").innerHTML = categories.map(c =>
+    `<button class="tab ${c === current ? "active" : ""}" data-cat="${c}">${c}</button>`).join("");
+  $("tabs").querySelectorAll(".tab").forEach(b => b.onclick = () => { current = b.dataset.cat; renderTabs(); renderGrid(); });
+}
+
+function renderGrid() {
+  const list = CONFIG.products.filter(p => current === "All" || p.category === current);
+  $("grid").innerHTML = list.map(p => {
+    const pic = p.image ? `<img src="${p.image}" alt="${p.name}" loading="lazy">` : p.icon;
+    const msg = `Hello, I'm interested in: ${p.name}. Please share details.`;
+    return `<article class="card">
+      <div class="pic">${pic}</div>
+      <div class="info"><h3>${p.name}</h3><span>${p.category}</span><br>
+      <a href="${waLink(msg)}" target="_blank" rel="noopener">Ask on WhatsApp →</a></div>
+    </article>`;
+  }).join("");
+}
+renderTabs(); renderGrid();
+</script>
+</body>
+</html>
